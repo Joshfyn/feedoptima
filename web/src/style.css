@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #101a15);
+  --ink: light-dark(#17211c, #e9f0ec);
+  --muted: light-dark(#51605a, #a5b5ad);
+  --line: light-dark(#cfd9d3, #30423a);
+  --field: #143d2a;
+  --maize: #f4bd2a;
+  --link: light-dark(#17603d, #7fd0a3);
+  --bad: light-dark(#a82315, #ff9484);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 216px minmax(0, 1fr);
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--link); }
+:focus-visible { outline: 3px solid var(--maize); outline-offset: 2px; }
+main:focus { outline: none; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; z-index: 1; padding: 8px 12px; background: var(--bg); }
+
+header { background: var(--field); padding: 22px 12px; }
+.brand { display: block; padding: 0 12px 18px; color: #fff; font-size: 21px; font-weight: 700; text-decoration: none; }
+nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 6px; color: #dbe9e1; text-decoration: none; }
+nav a:hover { background: #1f5139; }
+nav a[aria-current] { background: var(--maize); color: #17211c; font-weight: 600; }
+
+button { min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+#menu { display: none; }
+
+main { max-width: 860px; padding: clamp(24px, 5vw, 56px) clamp(16px, 5vw, 56px); }
+h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 38px); line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance; }
+.lead { max-width: 60ch; margin: 0 0 28px; color: var(--muted); font-size: 18px; }
+.unbuilt { padding: 18px 20px; border: 1px dashed var(--line); border-radius: 6px; }
+.unbuilt strong { display: block; }
+code { overflow-wrap: anywhere; }
+
+h2 { margin: 48px 0 0; font-size: 25px; line-height: 1.2; }
+button:disabled { opacity: 0.5; cursor: default; }
+.hint { margin: 8px 0 0; color: var(--muted); }
+
+table { width: 100%; margin: 36px 0 0; border-collapse: collapse; }
+caption { padding-bottom: 8px; font-size: 18px; font-weight: 600; text-align: start; }
+th, td { padding: 9px 12px 9px 0; border-top: 1px solid var(--line); text-align: start; overflow-wrap: anywhere; }
+th { color: var(--muted); font-weight: 400; }
+th:last-child, td:last-child { padding-right: 0; text-align: end; font-variant-numeric: tabular-nums; }
+
+.directory { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 36px; }
+.directory li { padding: 14px 0; border-top: 1px solid var(--line); }
+.directory a { font-size: 18px; font-weight: 600; }
+.directory p { margin: 2px 0 0; color: var(--muted); }
+
+dl { margin: 18px 0 24px; }
+dl div { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+dt { color: var(--muted); }
+dd { margin: 0; overflow-wrap: anywhere; }
+.good { color: var(--link); font-weight: 600; }
+.bad { color: var(--bad); font-weight: 600; }
+
+#banner:not(:empty) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 10px clamp(16px, 5vw, 56px); background: var(--maize); color: #17211c; font-weight: 600; }
+#banner p { margin: 0; }
+#banner button { background: #17211c; border-color: #17211c; color: #fff; }
+
+.skeleton i { display: block; height: 20px; margin: 22px 0; border-radius: 4px; background: var(--line); animation: pulse 1.2s ease-in-out infinite alternate; }
+.skeleton i:nth-child(even) { width: 70%; }
+@keyframes pulse { to { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .skeleton i { animation: none; } }
+
+@media (max-width: 760px) {
+  body { display: block; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 10px 16px; }
+  .brand { padding: 8px 0; }
+  #menu { display: block; border-color: #dbe9e1; background: transparent; color: #fff; }
+  nav { display: none; flex-basis: 100%; padding-top: 8px; }
+  #menu[aria-expanded="true"] + nav { display: block; }
+  dl div { grid-template-columns: 130px minmax(0, 1fr); }
+}

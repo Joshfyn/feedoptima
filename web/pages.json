@@ -1,0 +1,13 @@
+[
+  { "path": "/", "title": "Home", "nav": false },
+  { "path": "/formulate", "title": "Formulate", "nav": true, "ticket": "FO-401", "about": "Choose an animal, a batch size and your ingredients to get the cheapest recipe that meets every nutrition target." },
+  { "path": "/recipes", "title": "Recipes", "nav": true, "ticket": "FO-409", "about": "Open saved recipes and print a mixing sheet." },
+  { "path": "/market", "title": "Market", "nav": true, "ticket": "FO-303", "about": "Move through a simulated year of ingredient prices and stock." },
+  { "path": "/orders", "title": "Orders", "nav": true, "ticket": "FO-506", "about": "Follow requests, quotes and deliveries, and see what you have spent." },
+  { "path": "/suppliers", "title": "Suppliers", "nav": true, "ticket": "FO-106", "about": "Browse simulated regional suppliers and what they sell." },
+  { "path": "/ingredients", "title": "Ingredients", "nav": true, "ticket": "FO-103", "about": "Look up the nutrients in each feed ingredient." },
+  { "path": "/profiles", "title": "Profiles", "nav": true, "ticket": "FO-104", "about": "See what each animal needs at each stage." },
+  { "path": "/baselines", "title": "Baselines", "nav": true, "ticket": "FO-105", "about": "See the commercial feeds that recipes are compared with." },
+  { "path": "/status", "title": "System status", "nav": true },
+  { "path": "/qa", "title": "QA console", "nav": false, "ticket": "FO-107", "about": "Check backend work against known answers." }
+]

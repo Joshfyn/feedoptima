@@ -1,0 +1,13 @@
+name|species|CP|ME_POULTRY|ME_PIG|DE_FISH|CF|CA|AVP|LYS|MET
+Broiler Starter|Poultry|22-24|2950-3100|||-5|0.95-1.1|0.45-|1.2-|0.5-
+Broiler Grower|Poultry|20-22|3000-3150|||-5|0.85-1|0.42-|1.05-|0.45-
+Broiler Finisher|Poultry|18-20|3050-3200|||-5|0.8-0.95|0.38-|0.95-|0.4-
+Chick Starter|Poultry|19-21|2800-2950|||-6|0.95-1.1|0.45-|1-|0.42-
+Pullet Grower|Poultry|15-17|2700-2850|||-7|0.9-1.1|0.38-|0.7-|0.32-
+Layer Mash|Poultry|16-18|2700-2850|||-7|3.6-4.2|0.35-|0.78-|0.38-
+Pig Weaner|Pigs|20-22||3200-3400||-5|0.75-0.9|0.38-|1.25-|0.36-
+Pig Grower|Pigs|16-18||3100-3300||-7|0.6-0.8|0.25-|0.9-|0.27-
+Pig Finisher|Pigs|13.5-16||3050-3300||-9|0.5-0.7|0.2-|0.7-|0.21-
+Catfish Fingerling|Aquaculture|40-45|||2900-3400|-6|0.8-2.5|0.6-|2-|0.8-
+Catfish Grower|Aquaculture|32-36|||2700-3200|-8|0.5-2.5|0.5-|1.6-|0.6-
+Tilapia Grower|Aquaculture|28-32|||2600-3100|-10|0.5-2.5|0.4-|1.4-|0.55-

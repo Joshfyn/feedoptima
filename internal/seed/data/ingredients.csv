@@ -1,0 +1,61 @@
+name|category|price_naira|import_pct|max_pct|max_reason|CP|ME_POULTRY|ME_PIG|DE_FISH|CF|CA|AVP|LYS|MET|MOISTURE
+Yellow maize|Cereals|400|0|||8.5|3350|3300|2900|2.2|0.02|0.08|0.25|0.18|12
+White maize|Cereals|390|0|||8.7|3330|3290|2880|2.3|0.02|0.08|0.25|0.18|12
+Sorghum|Cereals|380|0|||9.5|3250|3260|2750|2.6|0.03|0.09|0.22|0.16|12
+Pearl millet|Cereals|410|0|||11|3150|3050|2700|3.5|0.04|0.1|0.35|0.24|11
+Wheat|Cereals|560|80|||11.5|3050|3250|2800|2.6|0.05|0.12|0.32|0.18|12
+Broken rice|Cereals|450|20|||8|3300|3400|2950|1|0.04|0.08|0.28|0.18|12
+Maize bran|Milling by-products|240|0|||9.5|2200|2500|2000|10|0.04|0.15|0.35|0.17|11
+Wheat offal|Milling by-products|260|60|||16|1650|2250|1900|10|0.13|0.35|0.6|0.22|11
+Wheat middlings|Milling by-products|300|60|||16|2100|2900|2200|7.5|0.12|0.3|0.6|0.24|11
+Rice bran, full fat|Milling by-products|250|0|20|High oil turns rancid in storage|13|2850|3000|2600|11|0.07|0.25|0.6|0.26|10
+Rice bran, defatted|Milling by-products|210|0|||15|1900|2450|1900|13|0.1|0.3|0.65|0.28|10
+Biscuit waste|Milling by-products|360|10|20|High salt and sugar|9|3500|3700|3100|2|0.1|0.12|0.25|0.14|8
+Cassava root meal|Roots and tubers|270|0|30|Residual cyanide and low protein|2.5|3000|3200|2700|4|0.15|0.05|0.08|0.03|12
+Cassava peel meal|Roots and tubers|130|0|15|Residual cyanide and high fibre|5|1900|2300|1700|14|0.35|0.05|0.18|0.07|12
+Sweet potato meal|Roots and tubers|280|0|30|Bulky, with little protein|4.5|2900|3100|2600|3.5|0.15|0.08|0.2|0.07|12
+Yam peel meal|Roots and tubers|140|0|15|High fibre|9|2300|2400|1800|10|0.25|0.08|0.35|0.12|12
+Plantain peel meal|Roots and tubers|120|0|10|Tannins and high fibre|8|1900|2100|1600|13|0.4|0.08|0.3|0.1|12
+Cocoyam meal|Roots and tubers|260|0|15|Irritating unless well cooked|5|2900|3000|2500|3|0.12|0.07|0.25|0.08|12
+Soybean meal 44%|Protein meals|850|60|||44|2230|3150|3000|7|0.3|0.22|2.75|0.62|11
+Soybean meal 48%|Protein meals|930|80|||48|2440|3300|3150|3.5|0.27|0.22|3|0.67|11
+Full-fat soya, roasted|Protein meals|880|10|30|High oil softens body fat|37|3300|3700|3900|5.5|0.25|0.18|2.35|0.52|9
+Groundnut cake|Protein meals|780|0|20|Risk of aflatoxin|45|2600|3100|3000|7|0.17|0.18|1.55|0.48|9
+Cottonseed cake|Protein meals|520|0|10|Contains gossypol|38|2100|2600|2700|13|0.2|0.3|1.55|0.55|9
+Palm kernel cake|Protein meals|210|0|20|High fibre and gritty texture|18|2000|2300|2100|16|0.25|0.18|0.6|0.35|9
+Sunflower cake|Protein meals|480|20|15|High fibre|32|1900|2300|2400|20|0.35|0.28|1.1|0.7|9
+Sesame cake|Protein meals|620|0|10|Phytate ties up minerals|42|2300|3000|2900|6.5|2|0.35|1.1|1.15|8
+Coconut cake|Protein meals|330|0|15|High fibre and poor protein balance|21|1700|2700|2300|13|0.18|0.2|0.55|0.33|9
+Rapeseed meal|Protein meals|640|100|10|Bitter compounds lower intake|36|1900|2700|2700|11.5|0.65|0.3|2|0.72|10
+Maize gluten meal 60%|Protein meals|1250|90|||60|3700|3900|4000|1.5|0.03|0.15|1|1.45|10
+Maize gluten feed|Protein meals|390|70|15|Bulky, with poor protein balance|21|1750|2600|2200|8.5|0.1|0.25|0.62|0.34|10
+Cowpea|Protein meals|720|0|20|Must be heated to destroy natural toxins|24|2800|3100|2800|5|0.1|0.15|1.6|0.32|11
+Pigeon pea|Protein meals|600|0|20|Must be heated to destroy natural toxins|21|2700|3000|2600|8|0.13|0.13|1.4|0.25|11
+Moringa leaf meal|Leaf meals|550|0|10|Bulky, with high fibre|27|2000|2100|2000|11|2|0.15|1.3|0.38|9
+Leucaena leaf meal|Leaf meals|300|0|5|Contains mimosine|24|1500|1700|1600|15|1.9|0.1|1.3|0.34|10
+Cassava leaf meal|Leaf meals|220|0|5|Residual cyanide|22|1500|1700|1600|17|1.2|0.12|1.25|0.34|10
+Brewer's dried grains|Brewery by-products|280|0|15|High fibre|25|2050|2150|2300|15|0.28|0.2|0.85|0.45|9
+Sorghum brewer's grains|Brewery by-products|250|0|15|High fibre|22|1950|2050|2200|15.5|0.2|0.18|0.65|0.38|9
+Brewer's dried yeast|Brewery by-products|950|10|5|Bitter taste at higher levels|45|2000|3100|3100|2.5|0.12|0.9|3.1|0.68|7
+Malt sprouts|Brewery by-products|270|0|10|Bitter, with high fibre|24|1400|1900|2000|14|0.2|0.2|1.1|0.32|8
+Fish meal 65%|Fish and animal meals|2400|90|15|Cost, and a fishy taste in meat and eggs|65|2900|3300|4100|0.8|4|2.6|4.9|1.8|8
+Local fish meal 55%|Fish and animal meals|1700|0|15|Variable quality and a fishy taste|55|2600|2900|3600|1|6|3|3.9|1.45|9
+Blood meal|Fish and animal meals|900|0|5|Poor taste and unbalanced protein|80|2900|2900|3300|1|0.3|0.2|7|0.95|9
+Meat and bone meal|Fish and animal meals|800|20|10|High in minerals|50|2200|2400|2900|2.5|9.5|4.6|2.6|0.67|6
+Poultry by-product meal|Fish and animal meals|950|0|15|Variable quality|58|2900|3000|3600|2|3.5|2|3.3|1.05|7
+Hydrolysed feather meal|Fish and animal meals|650|0|5|Poorly balanced protein|80|2500|2500|3100|1|0.3|0.4|1.9|0.55|8
+Shrimp waste meal|Fish and animal meals|700|0|10|High in shell and salt|42|1700|1900|2200|14|9|1.4|2.1|0.8|9
+Black soldier fly larvae meal|Insect meals|1100|0|20|Limited feeding data above this level|42|3300|3600|3800|8|5|0.7|2.4|0.78|7
+Black soldier fly larvae, defatted|Insect meals|1250|0|20|Limited feeding data above this level|55|2500|2900|3200|10|6|0.9|3.1|0.98|6
+Housefly larvae meal|Insect meals|900|0|15|Limited feeding data above this level|50|2900|3300|3500|6|0.5|0.9|3|1.1|7
+Palm oil|Fats and oils|1600|10|6|More makes feed greasy and hard to handle|0|8000|8100|8200|0|0|0|0|0|0.5
+Soya oil|Fats and oils|2100|70|6|More makes feed greasy and hard to handle|0|8700|8400|8700|0|0|0|0|0|0.5
+Limestone|Minerals|90|0|||0|0|0|0|0|38|0|0|0|1
+Oyster shell|Minerals|110|0|||0|0|0|0|0|37|0.05|0|0|1
+Bone meal|Minerals|350|0|||7|0|0|0|0|28|13|0|0|5
+Dicalcium phosphate|Minerals|1300|100|||0|0|0|0|0|23|17.5|0|0|3
+Monocalcium phosphate|Minerals|1500|100|||0|0|0|0|0|16|21|0|0|3
+Salt|Minerals|250|0|0.5|Too much salt is harmful|0|0|0|0|0|0.3|0|0|0|1
+L-lysine HCl|Additives|3800|100|1|Only small amounts are needed|94|3900|4500||0|0|0|78|0|1
+DL-methionine|Additives|6500|100|0.8|Only small amounts are needed|58|5000|5500||0|0|0|0|99|0.5
+Vitamin and mineral premix|Additives|4200|100|0.5|Follow the maker's rate||||||||||

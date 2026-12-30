@@ -1,0 +1,11 @@
+code|name|unit|explanation
+CP|Crude protein|ppm|Builds muscle, eggs and feathers.
+ME_POULTRY|Metabolisable energy, poultry|kcal/kg|Energy a bird can use from the feed.
+ME_PIG|Metabolisable energy, pigs|kcal/kg|Energy a pig can use from the feed.
+DE_FISH|Digestible energy, fish|kcal/kg|Energy a fish can digest from the feed.
+CF|Crude fibre|ppm|Hard-to-digest plant material. Too much slows growth.
+CA|Calcium|ppm|Needed for bones and eggshells.
+AVP|Available phosphorus|ppm|The part of phosphorus the animal can use for bones.
+LYS|Lysine|ppm|An essential amino acid, often the first to run short.
+MET|Methionine|ppm|An essential amino acid for growth and feathers.
+MOISTURE|Moisture|ppm|Water in the ingredient. More water means less of everything else.
